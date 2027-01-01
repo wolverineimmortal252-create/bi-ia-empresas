@@ -9,6 +9,12 @@ Indicadores públicos sobre adoção de IA, ganhos de produtividade, celeridade 
 - `dados_ia.csv`: os mesmos dados em CSV
 - `guia_power_bi.md`: como montar o relatório no Power BI Desktop
 - `resumo_ia_empresas.png`: quadro resumo em imagem
+- `artigo_analistas_e_ia.md`: artigo sobre o papel do analista de sistemas
+- `comparativo_ia_qualificacao.png`: iniciantes e experientes usando IA para programar
+
+## Quem usa faz diferença
+
+![Comparativo por nível de domínio da tarefa](comparativo_ia_qualificacao.png)
 
 ## Vantagens
 - Automação de testes, documentação, relatórios e triagem de chamados
