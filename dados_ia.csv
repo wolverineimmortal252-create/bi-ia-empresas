@@ -1,0 +1,24 @@
+id,grupo,indicador,periodo,valor,unidade,fonte,url,observacao
+ado23,adocao,Organizações que usam IA,2023,55,%,Stanford AI Index 2026,https://hai.stanford.edu/ai-index/2026-ai-index-report/economy,Mundo
+ado25,adocao,Organizações que usam IA,2025,88,%,Stanford AI Index 2026,https://hai.stanford.edu/ai-index/2026-ai-index-report/economy,Mundo
+br22,brasil,Indústrias brasileiras que usam IA,2022,16.9,%,"IBGE, Pintec Semestral 2024",https://agenciadenoticias.ibge.gov.br/en/agencia-news/44561-from-2022-to-2024-percentage-of-industrial-companies-using-artificial-intelligence-rises-from-16-9-to-41-9.html,Empresas com 100+ pessoas
+br24,brasil,Indústrias brasileiras que usam IA,2024,41.9,%,"IBGE, Pintec Semestral 2024",https://agenciadenoticias.ibge.gov.br/en/agencia-news/44561-from-2022-to-2024-percentage-of-industrial-companies-using-artificial-intelligence-rises-from-16-9-to-41-9.html,Empresas com 100+ pessoas
+esc25,escala,IA em expansão na empresa toda,2025,38,%,"McKinsey, State of AI 2026",https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai,Respondentes
+esc26,escala,IA em expansão na empresa toda,2026,44,%,"McKinsey, State of AI 2026",https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai,Respondentes
+ag25,escala,Agentes em expansão (grandes empresas),2025,27,%,"McKinsey, State of AI 2026",https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai,Receita acima de US$ 1 bi
+ag26,escala,Agentes em expansão (grandes empresas),2026,40,%,"McKinsey, State of AI 2026",https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai,Receita acima de US$ 1 bi
+ind26,valor,Dizem que a IA aumentou a própria produtividade,2026,80,%,"McKinsey, State of AI 2026",https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai,Percepção
+ebit26,valor,Atribuem algum impacto no lucro (EBIT) à IA,2026,37,%,"McKinsey, State of AI 2026",https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai,Quase igual a 2025
+devuso,dev,Profissionais de tecnologia que usam IA no trabalho,2025,90,%,DORA 2025 (Google Cloud),https://cloud.google.com/blog/products/ai-machine-learning/announcing-the-2025-dora-report,Pesquisa
+devprod,dev,Acham que a produtividade aumentou (mais de),2025,80,%,DORA 2025 (Google Cloud),https://cloud.google.com/blog/products/ai-machine-learning/announcing-the-2025-dora-report,Percepção
+sup,ganho,Atendimento ao cliente,2025,14,%,Stanford AI Index 2026,https://hai.stanford.edu/ai-index/2026-ai-index-report/economy,Estudos citados: 14% a 15%
+soft,ganho,Desenvolvimento de software,2025,26,%,Stanford AI Index 2026,https://hai.stanford.edu/ai-index/2026-ai-index-report/economy,Estudos citados
+mkt,ganho,Produção de marketing,2025,50,%,Stanford AI Index 2026,https://hai.stanford.edu/ai-index/2026-ai-index-report/economy,Estudos citados
+tarefas,entrega,Tarefas concluídas por desenvolvedor,2026,33.7,% de variação,"Faros AI, Engineering Report 2026",https://www.faros.ai/blog/ai-acceleration-whiplash-takeaways,Telemetria: menor vs. maior uso de IA
+epicos,entrega,Épicos concluídos por desenvolvedor,2026,66,% de variação,"Faros AI, Engineering Report 2026",https://www.faros.ai/blog/ai-acceleration-whiplash-takeaways,Telemetria: menor vs. maior uso de IA
+bugs,risco,Bugs por desenvolvedor,2026,54,% de variação,"Faros AI, Engineering Report 2026",https://www.faros.ai/blog/ai-acceleration-whiplash-takeaways,Telemetria: menor vs. maior uso de IA
+inc,risco,Incidentes por pull request,2026,242.7,% de variação,"Faros AI, Engineering Report 2026",https://www.faros.ai/blog/ai-acceleration-whiplash-takeaways,Telemetria: menor vs. maior uso de IA
+rev,risco,Tempo mediano em revisão de código,2026,441.5,% de variação,"Faros AI, Engineering Report 2026",https://ec.linkedin.com/in/efrennarvaez,Resumo de terceiro do relatório Faros
+swe24,bench,Correção de problemas no teste SWE-bench Verified,início do período,60,%,Stanford AI Index 2026,https://hai.stanford.edu/ai-index/2026-ai-index-report,Teste de laboratório
+swe25,bench,Correção de problemas no teste SWE-bench Verified,um ano depois,100,%,Stanford AI Index 2026,https://hai.stanford.edu/ai-index/2026-ai-index-report,Quase 100%; teste de laboratório
+metr,cautela,Tempo a mais para desenvolvedores experientes usando IA,2025,19,%,"METR, fev/2026",https://metr.org/blog/2026-02-24-uplift-update/,"Estudo do início de 2025; em 2026 o ganho é provável, mas a evidência é fraca"
