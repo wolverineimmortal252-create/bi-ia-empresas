@@ -2,10 +2,13 @@
 
 Indicadores públicos sobre adoção de IA, ganhos de produtividade, celeridade nas entregas e correção de bugs.
 
+![Resumo em formato BI](resumo_ia_empresas.png)
+
 ## Arquivos
 - `dados_ia_empresas.xlsx`: planilha com a tabela Indicadores
 - `dados_ia.csv`: os mesmos dados em CSV
 - `guia_power_bi.md`: como montar o relatório no Power BI Desktop
+- `resumo_ia_empresas.png`: quadro resumo em imagem
 
 ## Vantagens
 - Automação de testes, documentação, relatórios e triagem de chamados
